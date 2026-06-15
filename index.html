@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Aluguel de Caçambas em Balneário Camboriú | Entrega Rápida</title>
+  <meta name="description" content="Aluguel de caçambas de entulho em Balneário Camboriú, Camboriú e Itajaí. Entrega rápida, descarte legalizado e atendimento via WhatsApp.">
+  <meta property="og:title" content="Aluguel de Caçambas em Balneário Camboriú">
+  <meta property="og:description" content="Remoção de entulho com agilidade e responsabilidade ambiental em BC, Camboriú e Itajaí.">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --whatsapp: #25D366;
+      --whatsapp-hover: #20ba5a;
+      
+      /* Simulando o tema shadcn/config padrão do seu projeto */
+      --primary: #1e293b;
+      --primary-foreground: #ffffff;
+      --background: #ffffff;
+      --foreground: #0f172a;
+      --secondary: #f8fafc;
+      --muted-foreground: #64748b;
+      --border: #e2e8f0;
+      --input: #cbd5e1;
+      --card: #ffffff;
+      
+      --gradient-hero: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+      --shadow-elegant: 0 10px 25px -5px rgb(0 0 0 / 0.05), 0 8px 10px -6px rgb(0 0 0 / 0.05);
+    }
+
+    /* Classes utilitárias baseadas nas variáveis */
+    .bg-background { background-color: var(--background); }
+    .text-foreground { color: var(--foreground); }
+    .border-border { border-color: var(--border); }
+    .bg-card { background-color: var(--card); }
+    .bg-secondary { background-color: var(--secondary); }
+    .text-primary { color: var(--primary); }
+    .bg-primary { background-color: var(--primary); }
+    .text-primary-foreground { color: var(--primary-foreground); }
+    .text-muted-foreground { color: var(--muted-foreground); }
+    .border-input { border-color: var(--input); }
+
+    /* Animação Pulse do Botão do WhatsApp */
+    @keyframes whatsappPulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 10px 15px -3px rgba(37, 211, 102, 0.3); }
+      50% { transform: scale(1.04); box-shadow: 0 15px 25px -3px rgba(37, 211, 102, 0.5); }
+    }
+    .animate-whatsapp-pulse {
+      animation: whatsappPulse 3s infinite ease-in-out;
+    }
+    /* Desativa o pulse no botão flutuante ao passar o mouse */
+    .animate-whatsapp-pulse:hover {
+      animation-play-state: paused;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-background text-foreground antialiased font-sans">
+
+  <script>
+    const WHATSAPP_URL = "https://api.whatsapp.com/send?phone=5544991579028&text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20aluguel%20de%20ca%C3%A7amba%20em%20Balne%C3%A1rio%20Cambori%C3%BA.";
+  </script>
+
+  <header class="sticky top-0 z-40 border-b border-border bg-white/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+      <div class="flex items-center gap-2 font-bold text-primary text-xl">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><circle cx="7.5" cy="18.5" r="2.5"/><path d="M10.5 18.5h4"/><circle cx="18.5" cy="18.5" r="2.5"/><path d="M21.5 18h.5a1 1 0 0 0 1-1v-4h-7v6h.5"/><path d="M19 13h4M15 9h4v4h-4z"/></svg>
+        <span>Caçambas BC</span>
+      </div>
+      <a href="https://api.whatsapp.com/send?phone=5544991579028&text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20aluguel%20de%20ca%C3%A7amba%20em%20Balne%C3%A1rio%20Cambori%C3%BA." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 rounded-full bg-[var(--whatsapp)] px-4 py-2 text-sm font-semibold text-white hover:bg-[var(--whatsapp-hover)] transition">
+        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.554-5.338 11.89-11.893 11.89a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.595 5.357l-.999 3.648 3.893-.604zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.149-.173.198-.297.297-.495.099-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z" /></svg>
+        Orçamento
+      </a>
+    </div>
+  </header>
+
+  <section class="relative overflow-hidden" style="background: var(--gradient-hero);">
+    <div class="mx-auto grid max-w-6xl gap-10 px-4 py-16 md:grid-cols-2 md:items-center md:py-24">
+      <div class="text-white">
+        <span class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-white/90 ring-1 ring-white/20">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Balneário Camboriú · Camboriú · Itajaí
+        </span>
+        <h1 class="mt-4 text-4xl font-bold leading-tight md:text-5xl">
+          Aluguel de Caçambas em Balneário Camboriú – Agilidade para sua Obra
+        </h1>
+        <p class="mt-5 text-lg text-white/80">
+          Remoção de entulho com responsabilidade ambiental e entrega rápida em todos os bairros de BC, Camboriú e Itajaí.
+        </p>
+        <div class="mt-8">
+          <a href="https://api.whatsapp.com/send?phone=5544991579028&text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20aluguel%20de%20ca%C3%A7amba%20em%20Balne%C3%A1rio%20Cambori%C3%BA." target="_blank" rel="noopener noreferrer" class="animate-whatsapp-pulse inline-flex items-center justify-center gap-2 rounded-full bg-[var(--whatsapp)] px-7 py-4 text-base font-semibold text-white shadow-lg transition hover:bg-[var(--whatsapp-hover)] hover:scale-[1.02]">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.554-5.338 11.89-11.893 11.89a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.595 5.357l-.999 3.648 3.893-.604zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.149-.173.198-.297.297-.495.099-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z" /></svg>
+            Pedir Orçamento via WhatsApp
+          </a>
+        </div>
+        <div class="mt-6 flex flex-wrap gap-5 text-sm text-white/75">
+          <span class="flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Entrega no mesmo dia
+          </span>
+          <span class="flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 3.58 0 8a7 7 0 0 1-8 10Z"/><path d="M9.3 10.5c4.7 4.7 4.7 4.7 4.7 4.7"/></svg>
+            Descarte ecológico
+          </span>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="absolute -inset-4 rounded-3xl bg-white/10 blur-2xl"></div>
+        <img src="http://googleusercontent.com/image_collection/image_retrieval/10747757044393997747" alt="Caçamba de entulho em Balneário Camboriú" class="relative w-full rounded-2xl h-[400px] object-cover shadow-2xl" width="1280" height="960">
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 py-20">
+    <div class="mb-12 text-center">
+      <h2 class="text-3xl font-bold text-primary md:text-4xl">Nossos Serviços</h2>
+      <p class="mt-3 text-muted-foreground">Soluções sob medida para cada tipo de obra.</p>
+    </div>
+    <div class="grid gap-6 md:grid-cols-3">
+      <div class="group overflow-hidden rounded-2xl border border-border bg-card shadow-[var(--shadow-card)] transition hover:-translate-y-1 hover:shadow-[var(--shadow-elegant)]">
+        <div class="p-6">
+          <h3 class="text-lg font-semibold text-primary">Pequenas Reformas Residenciais</h3>
+          <p class="mt-2 text-sm text-muted-foreground">Ideal para reformas em apartamentos, casas e comércios locais.</p>
+          <a href="https://api.whatsapp.com/send?phone=5544991579028&text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20aluguel%20de%20ca%C3%A7amba%20em%20Balne%C3%A1rio%20Cambori%C3%BA." target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[var(--whatsapp)] hover:underline">
+            Solicitar agora →
+          </a>
+        </div>
+      </div>
+      <div class="group overflow-hidden rounded-2xl border border-border bg-card shadow-[var(--shadow-card)] transition hover:-translate-y-1 hover:shadow-[var(--shadow-elegant)]">
+        <img src="http://googleusercontent.com/image_collection/image_retrieval/8280562346772952084" alt="Grandes Canteiros de Obras" loading="lazy" class="h-48 w-full object-cover" width="1280" height="800">
+        <div class="p-6">
+          <h3 class="text-lg font-semibold text-primary">Grandes Canteiros de Obras</h3>
+          <p class="mt-2 text-sm text-muted-foreground">Logística eficiente com entrega em escala para construtoras e prédios em BC.</p>
+          <a href="https://api.whatsapp.com/send?phone=5544991579028&text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20aluguel%20de%20ca%C3%A7amba%20em%20Balne%C3%A1rio%20Cambori%C3%BA." target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[var(--whatsapp)] hover:underline">
+            Solicitar agora →
+          </a>
+        </div>
+      </div>
+      <div class="group overflow-hidden rounded-2xl border border-border bg-card shadow-[var(--shadow-card)] transition hover:-translate-y-1 hover:shadow-[var(--shadow-elegant)]">
+        <div class="p-6">
+          <h3 class="text-lg font-semibold text-primary">Condomínios e Indústrias</h3>
+          <p class="mt-2 text-sm text-muted-foreground">Contratos flexíveis para limpeza de pátios e descarte de materiais pesados.</p>
+          <a href="https://api.whatsapp.com/send?phone=5544991579028&text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20aluguel%20de%20ca%C3%A7amba%20em%20Balne%C3%A1rio%20Cambori%C3%BA." target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-[var(--whatsapp)] hover:underline">
+            Solicitar agora →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-secondary py-20">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="mb-12 text-center">
+        <h2 class="text-3xl font-bold text-primary md:text-4xl">Por que escolher a gente</h2>
+      </div>
+      <div class="grid gap-8 md:grid-cols-3">
+        <div class="rounded-2xl bg-card p-7 text-center shadow-[var(--shadow-card)]">
+          <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 class="mt-5 text-lg font-semibold text-primary">Entrega e Retirada Rápida</h3>
+          <p class="mt-2 text-sm text-muted-foreground">Pontualidade para a sua obra ou reforma não ficar parada.</p>
+        </div>
+        <div class="rounded-2xl bg-card p-7 text-center shadow-[var(--shadow-card)]">
+          <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3 class="mt-5 text-lg font-semibold text-primary">Descarte 100% Legalizado</h3>
+          <p class="mt-2 text-sm text-muted-foreground">Atendimento às normas ambientais com emissão de MTR e destino correto ao entulho.</p>
+        </div>
+        <div class="rounded-2xl bg-card p-7 text-center shadow-[var(--shadow-card)]">
+          <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m13 2-2 10h9L11 22l2-10H4L13 2z"/></svg>
+          </div>
+          <h3 class="mt-5 text-lg font-semibold text-primary">Atendimento Descomplicado</h3>
+          <p class="mt-2 text-sm text-muted-foreground">Sem burocracia, agendamento direto e rápido pelo WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 py-20">
+    <div class="mb-12 text-center">
+      <h2 class="text-3xl font-bold text-primary md:text-4xl">Como funciona</h2>
+      <p class="mt-3 text-muted-foreground">Simples, rápido e sem complicação.</p>
+    </div>
+    <div class="grid gap-6 md:grid-cols-4">
+      <div class="relative rounded-2xl border border-border bg-card p-6">
+        <span class="absolute -top-3 left-6 rounded-full bg-primary px-3 py-1 text-xs font-bold text-white">Passo 1</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mt-3 text-[var(--whatsapp)]"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <h3 class="mt-3 font-semibold text-primary">Contato e Bairro</h3>
+        <p class="mt-2 text-sm text-muted-foreground">Clique no botão e informe a localização da sua obra pelo WhatsApp.</p>
+      </div>
+      <div class="relative rounded-2xl border border-border bg-card p-6">
+        <span class="absolute -top-3 left-6 rounded-full bg-primary px-3 py-1 text-xs font-bold text-white">Passo 2</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mt-3 text-[var(--whatsapp)]"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+        <h3 class="mt-3 font-semibold text-primary">Agendamento da Entrega</h3>
+        <p class="mt-2 text-sm text-muted-foreground">Deixamos a caçamba estacionada no dia e horário combinado.</p>
+      </div>
+      <div class="relative rounded-2xl border border-border bg-card p-6">
+        <span class="absolute -top-3 left-6 rounded-full bg-primary px-3 py-1 text-xs font-bold text-white">Passo 3</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mt-3 text-[var(--whatsapp)]"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="12" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg>
+        <h3 class="mt-3 font-semibold text-primary">Prazo Flexível</h3>
+        <p class="mt-2 text-sm text-muted-foreground">Você utiliza o espaço pelo tempo necessário para descartar o entulho.</p>
+      </div>
+      <div class="relative rounded-2xl border border-border bg-card p-6">
+        <span class="absolute -top-3 left-6 rounded-full bg-primary px-3 py-1 text-xs font-bold text-white">Passo 4</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mt-3 text-[var(--whatsapp)]"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M16 3h5v5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 21H3v-5"/></svg>
+        <h3 class="mt-3 font-semibold text-primary">Coleta e Destino</h3>
+        <p class="mt-2 text-sm text-muted-foreground">Nossa equipe retira a caçamba e faz o descarte ecológico do material.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-secondary py-20">
+    <div class="mx-auto max-w-2xl px-4">
+      <div class="rounded-3xl bg-card p-8 shadow-[var(--shadow-elegant)] md:p-10">
+        <h2 class="text-center text-2xl font-bold text-primary md:text-3xl">
+          Gostaria de receber um orçamento por e-mail ou telefone?
+        </h2>
+        <p class="mt-2 text-center text-sm text-muted-foreground">
+          Preencha abaixo e enviaremos via WhatsApp.
+        </p>
+        
+        <form id="orcamentoForm" class="mt-8 space-y-4">
+          <input required id="nome" type="text" placeholder="Nome completo" class="w-full rounded-lg border border-input bg-background px-4 py-3 text-sm outline-none focus:border-slate-800 focus:ring-2 focus:ring-slate-800/20">
+          
+          <input required id="telefone" type="tel" placeholder="Telefone / WhatsApp" class="w-full rounded-lg border border-input bg-background px-4 py-3 text-sm outline-none focus:border-slate-800 focus:ring-2 focus:ring-slate-800/20">
+          
+          <input required id="bairro" type="text" placeholder="Bairro da obra" class="w-full rounded-lg border border-input bg-background px-4 py-3 text-sm outline-none focus:border-slate-800 focus:ring-2 focus:ring-slate-800/20">
+          
+          <select required id="tipo" class="w-full rounded-lg border border-input bg-background px-4 py-3 text-sm outline-none focus:border-slate-800 focus:ring-2 focus:ring-slate-800/20">
+            <option>Alvenaria/Tijolo</option>
+            <option>Madeira</option>
+            <option>Gesso</option>
+            <option>Misturado</option>
+          </select>
+          
+          <div class="flex justify-center pt-2">
+            <button type="submit" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-8 py-4 text-base font-semibold text-white transition hover:bg-slate-800/90 cursor-pointer">
+              Enviar Solicitação
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-primary text-white">
+    <div class="mx-auto grid max-w-6xl gap-8 px-4 py-12 md:grid-cols-3">
+      <div>
+        <div class="flex items-center gap-2 font-bold text-xl">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><circle cx="7.5" cy="18.5" r="2.5"/><path d="M10.5 18.5h4"/><circle cx="18.5" cy="18.5" r="2.5"/><path d="M21.5 18h.5a1 1 0 0 0 1-1v-4h-7v6h.5"/><path d="M19 13h4M15 9h4v4h-4z"/></svg>
+          Caçambas BC
+        </div>
+        <p class="mt-3 text-sm text-white/70">
+          Aluguel de caçambas em Balneário Camboriú, Camboriú e Itajaí.
+        </p>
+      </div>
+      <div>
+        <h4 class="font-semibold">Atendimento</h4>
+        <p class="mt-3 flex items-center gap-2 text-sm text-white/80">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Segunda a Sábado · 7h às 19h
+        </p>
+        <p class="mt-2 flex items-center gap-2 text-sm text-white/80">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (44) 99157-9028
+        </p>
+      </div>
+      <div>
+        <h4 class="font-semibold">Compromisso</h4>
+        <span class="mt-3 inline-flex items-center gap-2 rounded-full bg-[var(--whatsapp)]/20 px-3 py-1.5 text-sm text-white ring-1 ring-[var(--whatsapp)]/40">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 3.58 0 8a7 7 0 0 1-8 10Z"/><path d="M9.3 10.5c4.7 4.7 4.7 4.7 4.7 4.7"/></svg>
+          Selo de Descarte Ecológico
+        </span>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-5 text-center text-xs text-white/60">
+      © <span id="currentYear"></span> Caçambas BC · Todos os direitos reservados.
+    </div>
+  </footer>
+
+  <a href="https://api.whatsapp.com/send?phone=5544991579028&text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20aluguel%20de%20ca%C3%A7amba%20em%20Balne%C3%A1rio%20Cambori%C3%BA." target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" class="animate-whatsapp-pulse fixed bottom-6 right-6 z-[9999] flex h-16 w-16 items-center justify-center rounded-full bg-[var(--whatsapp)] text-white transition hover:bg-[var(--whatsapp-hover)] shadow-2xl">
+    <svg viewBox="0 0 24 24" class="h-8 w-8" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.554-5.338 11.89-11.893 11.89a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.595 5.357l-.999 3.648 3.893-.604zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.149-.173.198-.297.297-.495.099-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z" /></svg>
+  </a>
+
+  <script>
+    // Define o ano atual dinamicamente no footer
+    document.getElementById("currentYear").textContent = new Date().getFullYear();
+
+    // Captura e gerencia o envio do formulário
+    document.getElementById("orcamentoForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      
+      // Captura o estado dos inputs de forma limpa
+      const nome = document.getElementById("nome").value;
+      const telefone = document.getElementById("telefone").value;
+      const bairro = document.getElementById("bairro").value;
+      const tipo = document.getElementById("tipo").value;
+      
+      // Monta e codifica a mensagem idêntica à do seu app React
+      const msg = `Olá! Meu nome é ${nome}. Telefone: ${telefone}. Bairro da obra: ${bairro}. Tipo de entulho: ${tipo}.`;
+      
+      const whatsappUrlFinal = `https://api.whatsapp.com/send?phone=5544991579028&text=${encodeURIComponent(msg)}`;
+      
+      // Abre o WhatsApp em uma nova aba
+      window.open(whatsappUrlFinal, "_blank");
+    });
+  </script>
+</body>
+</html>
